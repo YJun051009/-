@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pylibs/
+.mplcache/
+bench/voxel_memory
+*.o
+build/
+install/
+log/
